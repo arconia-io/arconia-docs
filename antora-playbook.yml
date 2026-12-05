@@ -73,6 +73,7 @@ antora:
     - require: ./antora-extensions/latest-tag-resolver.js
       sources:
         - https://github.com/arconia-io/arconia-migrations.git
+    - require: ./antora-extensions/numbered-latest-version.js
 
 asciidoc:
   extensions:
@@ -87,7 +88,7 @@ urls:
   html_extension_style: indexify
   latest_prerelease_version_segment: snapshot
   latest_version_segment: latest
-  latest_version_segment_strategy: redirect:to
+  latest_version_segment_strategy: replace
 
 output:
   clean: true
